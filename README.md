@@ -1,16 +1,24 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Suryansh Singh Chauhan</h1>
 
-<!--
-**SuryanshSinghChauhan/SuryanshSinghChauhan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Data Analyst @ Olyv** | Fintech, Product & Lending Analytics | Aspiring Machine Learning Engineer
 
-Here are some ideas to get you started:
+I work across digital lending and product analytics, exploring customer journeys and lending funnels and turning complex data into actionable insights.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧰 Languages & tools
+
+`SQL` · `ClickHouse` · `BigQuery` · `Python` · `Airflow` · `GCP` · `Tableau` · `Excel`
+
+## 🚀 Selected projects
+
+| Project | Focus |
+| --- | --- |
+| [Human Activity Recognition](https://github.com/SuryanshSinghChauhan/Human-activity-ML) | Machine learning with accelerometer data |
+| [Face Detection](https://github.com/SuryanshSinghChauhan/Face-Detection) | Image recognition and face detection |
+| [Text Editor](https://github.com/SuryanshSinghChauhan/Project-2-Text-Editor-) | A Python and Tkinter text editor |
+| [Personal Finance Tracker](https://github.com/SuryanshSinghChauhan/Project-7-Passbook-) | A Python passbook for tracking finances |
+| [Voice Assistant](https://github.com/SuryanshSinghChauhan/Voice-Assitant-Alexa-) | A voice-activated personal assistant |
+| [Weather App](https://github.com/SuryanshSinghChauhan/WeatherApp) | A Python weather application |
+
+## 🤝 Connect
+
+[LinkedIn](https://www.linkedin.com/in/suryansh-singh-chauhan01/)
