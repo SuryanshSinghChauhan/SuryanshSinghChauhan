@@ -1,24 +1,25 @@
-<h1 align="center">Hi 👋, I'm Suryansh Singh Chauhan</h1>
+# Hi 👋, I'm Suryansh Singh Chauhan
 
-**Data Analyst @ Olyv** | Fintech, Product & Lending Analytics | Aspiring Machine Learning Engineer
+I'm a **Data Analyst at Olyv** working across fintech, product and lending analytics. I explore customer journeys and lending funnels, turning complex data into actionable insights.
 
-I work across digital lending and product analytics, exploring customer journeys and lending funnels and turning complex data into actionable insights.
+## 🌱 What do I do?
 
-## 🧰 Languages & tools
-
-`SQL` · `ClickHouse` · `BigQuery` · `Python` · `Airflow` · `GCP` · `Tableau` · `Excel`
+- Work across digital lending and product analytics.
+- Use SQL, ClickHouse, BigQuery, Python, Airflow, GCP, Tableau and Excel.
+- I'm an aspiring Machine Learning Engineer with an interest in applied machine learning.
 
 ## 🚀 Selected projects
 
-| Project | Focus |
-| --- | --- |
-| [Human Activity Recognition](https://github.com/SuryanshSinghChauhan/Human-activity-ML) | Machine learning with accelerometer data |
-| [Face Detection](https://github.com/SuryanshSinghChauhan/Face-Detection) | Image recognition and face detection |
-| [Text Editor](https://github.com/SuryanshSinghChauhan/Project-2-Text-Editor-) | A Python and Tkinter text editor |
-| [Personal Finance Tracker](https://github.com/SuryanshSinghChauhan/Project-7-Passbook-) | A Python passbook for tracking finances |
-| [Voice Assistant](https://github.com/SuryanshSinghChauhan/Voice-Assitant-Alexa-) | A voice-activated personal assistant |
-| [Weather App](https://github.com/SuryanshSinghChauhan/WeatherApp) | A Python weather application |
+- [Human Activity Recognition](https://github.com/SuryanshSinghChauhan/Human-activity-ML) — machine learning with accelerometer data.
+- [Face Detection](https://github.com/SuryanshSinghChauhan/Face-Detection) — image recognition and face detection.
+- [Text Editor](https://github.com/SuryanshSinghChauhan/Project-2-Text-Editor-) — a Python and Tkinter text editor.
+- [Personal Finance Tracker](https://github.com/SuryanshSinghChauhan/Project-7-Passbook-) — a Python passbook for tracking finances.
+- [Voice Assistant](https://github.com/SuryanshSinghChauhan/Voice-Assitant-Alexa-) — a voice-activated personal assistant.
+- [Weather App](https://github.com/SuryanshSinghChauhan/WeatherApp) — a Python weather application.
 
 ## 🤝 Connect
 
-[LinkedIn](https://www.linkedin.com/in/suryansh-singh-chauhan01/)
+- [LinkedIn](https://www.linkedin.com/in/suryansh-singh-chauhan01/)
+- [Kaggle](https://www.kaggle.com/suraynshkutkut)
+- [LeetCode](https://leetcode.com/u/Suryansh-Kutkut/)
+- [HackerRank](https://www.hackerrank.com/profile/reach_suryanshs1)
