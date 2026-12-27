@@ -1,11 +1,10 @@
-# Hi 👋, I'm Suryansh Singh Chauhan
+# Hey 👋, I'm Suryansh
 
-I'm a **Data Analyst at Olyv** working across fintech, product and lending analytics. I explore customer journeys and lending funnels, turning complex data into actionable insights.
+I'm a **data analyst at Olyv**, working on fintech, product and lending analytics. I look at customer journeys and lending funnels to make sense of the data.
 
-## 🌱 What do I do?
+## 🌱 A bit more about me
 
-- Work across digital lending and product analytics.
-- I'm an aspiring Machine Learning Engineer with an interest in applied machine learning.
+I'm interested in applied machine learning and hope to become a machine learning engineer.
 
 ## 🛠️ Technologies I use
 
@@ -23,7 +22,4 @@ I'm a **Data Analyst at Olyv** working across fintech, product and lending analy
 
 ## 🤝 Connect
 
-- [LinkedIn](https://www.linkedin.com/in/suryansh-singh-chauhan01/)
-- [Kaggle](https://www.kaggle.com/suraynshkutkut)
-- [LeetCode](https://leetcode.com/u/Suryansh-Kutkut/)
-- [HackerRank](https://www.hackerrank.com/profile/reach_suryanshs1)
+[<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" alt="LinkedIn" width="28" height="28">](https://www.linkedin.com/in/suryansh-singh-chauhan01/) [<img src="https://cdn.simpleicons.org/kaggle/20BEFF" alt="Kaggle" width="28" height="28">](https://www.kaggle.com/suraynshkutkut) [<img src="https://cdn.simpleicons.org/leetcode/FFA116" alt="LeetCode" width="28" height="28">](https://leetcode.com/u/Suryansh-Kutkut/) [<img src="https://cdn.simpleicons.org/hackerrank/00EA64" alt="HackerRank" width="28" height="28">](https://www.hackerrank.com/profile/reach_suryanshs1)
