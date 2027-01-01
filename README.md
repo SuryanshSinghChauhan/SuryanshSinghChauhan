@@ -1,4 +1,5 @@
 # Hey 👋, I'm Suryansh
+<p align="left"><img src="https://komarev.com/ghpvc/?username=SuryanshSinghChauhan&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" /></p>
 
 I'm a **data analyst at Olyv**, working on fintech, product and lending analytics. I look at customer journeys and lending funnels to make sense of the data.
 
@@ -23,3 +24,6 @@ I'm interested in applied machine learning and hope to become a machine learning
 ## 🤝 Connect
 
 [<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" alt="LinkedIn" width="28" height="28">](https://www.linkedin.com/in/suryansh-singh-chauhan01/) [<img src="https://cdn.simpleicons.org/kaggle/20BEFF" alt="Kaggle" width="28" height="28">](https://www.kaggle.com/suraynshkutkut) [<img src="https://cdn.simpleicons.org/leetcode/FFA116" alt="LeetCode" width="28" height="28">](https://leetcode.com/u/Suryansh-Kutkut/) [<img src="https://cdn.simpleicons.org/hackerrank/00EA64" alt="HackerRank" width="28" height="28">](https://www.hackerrank.com/profile/reach_suryanshs1)
+
+
+<img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=SuryanshSinghChauhan" alt="GitHub contribution streak" />
